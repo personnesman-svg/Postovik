@@ -1,0 +1,159 @@
+.auth-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 50vh;
+  width: 100%;
+  padding: 1rem;
+  box-sizing: border-box;
+}
+
+.auth-wrapper .card {
+  width: 100%;
+  max-width: 400px;
+  padding: 1.2rem;
+  border-radius: 20px;
+  background: #dfe5ef;
+  box-shadow: 8px 8px 20px rgba(0,0,0,0.2), -8px -8px 20px rgba(255,255,255,0.7);
+  transition: background 0.3s, box-shadow 0.3s;
+}
+
+.auth-wrapper label {
+  font-size: 0.9rem;
+  margin-top: 0.5rem;
+  display: block;
+  color: #333;
+  font-weight: 500;
+}
+
+.auth-wrapper input {
+  width: 100%;
+  padding: 0.4rem 0.7rem;
+  margin-top: 0.1rem;
+  border: none;
+  border-radius: 10px;
+  outline: none;
+  background: #e5ebf5;
+  box-shadow: inset 2px 2px 5px rgba(0,0,0,0.15), inset -2px -2px 5px rgba(255,255,255,0.7);
+  font-size: 0.9rem;
+}
+
+.auth-wrapper input:focus {
+  box-shadow: inset 2px 2px 8px rgba(0,0,0,0.2), inset -2px -2px 8px rgba(255,255,255,0.9);
+}
+
+.auth-wrapper .row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 0.8rem;
+}
+
+.auth-wrapper .signin {
+  background: #3b82f6;
+  color: white;
+  border: none;
+  padding: 0.4rem 1.2rem;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  font-weight: 600;
+  transition: background 0.2s, transform 0.1s;
+}
+
+.auth-wrapper .signin:hover {
+  background: #2563eb;
+  transform: scale(1.02);
+}
+
+.auth-wrapper .row a {
+  font-size: 0.8rem;
+  color: #3b82f6;
+  text-decoration: none;
+}
+
+.auth-wrapper .row a:hover {
+  text-decoration: underline;
+}
+
+.auth-wrapper .signup-text {
+  margin-top: 0.8rem;
+  font-size: 0.85rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.auth-wrapper .signup {
+  background: #22c55e;
+  color: white;
+  border: none;
+  padding: 0.4rem 1rem;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 0.85rem;
+  font-weight: 600;
+  transition: background 0.2s, transform 0.1s;
+}
+
+.auth-wrapper .signup:hover {
+  background: #16a34a;
+  transform: scale(1.02);
+}
+
+.auth-wrapper p {
+  color: black;
+  margin: 0;
+}
+
+@media (max-width: 480px) {
+  .auth-wrapper .card {
+    padding: 1rem;
+  }
+  .auth-wrapper label {
+    font-size: 0.8rem;
+    margin-top: 0.3rem;
+  }
+  .auth-wrapper input {
+    padding: 0.3rem 0.6rem;
+    font-size: 0.8rem;
+  }
+  .auth-wrapper .signin,
+  .auth-wrapper .signup {
+    padding: 0.3rem 0.8rem;
+    font-size: 0.8rem;
+  }
+  .auth-wrapper .row {
+    flex-wrap: wrap;
+    gap: 0.4rem;
+  }
+  .auth-wrapper .signup-text {
+    flex-wrap: wrap;
+    justify-content: center;
+    text-align: center;
+  }
+}
+
+.dark-theme .auth-wrapper .card {
+  background: #2a2a2a;
+  box-shadow: 8px 8px 20px rgba(0,0,0,0.6), -8px -8px 20px rgba(60,60,60,0.3);
+}
+
+.dark-theme .auth-wrapper label {
+  color: #ddd;
+}
+
+.dark-theme .auth-wrapper input {
+  background: #3a3a3a;
+  box-shadow: inset 2px 2px 8px rgba(0,0,0,0.5), inset -2px -2px 8px rgba(80,80,80,0.5);
+  color: #fff;
+}
+
+.dark-theme .auth-wrapper .row a {
+  color: #6b9eff;
+}
+
+.dark-theme .auth-wrapper p {
+  color: #ddd;
+}
