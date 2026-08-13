@@ -1,3 +1,4 @@
+import UserLabel from "./UserLabel";
 
 const PostCard = ({post})=>{
     return(
@@ -5,6 +6,7 @@ const PostCard = ({post})=>{
               <h3>{post.title}</h3>
               <p>{post.desc}</p>
               <a href='#'>Read more</a>
+              <UserLabel post={post}></UserLabel>
             </article>
     );
 }

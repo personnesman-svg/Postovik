@@ -127,13 +127,16 @@ button {
 }
 
 .post-card p {
-  color: var(--color-text);
   font-size: 0.95rem;
 }
 
 .post-card a {
   color: var(--color-text);
   font-weight: 500;
+}
+.post-card a:hover {
+  color: whitesmoke;
+  text-shadow: 0 0 4px black;
 }
 
 .search-input {
