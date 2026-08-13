@@ -40,7 +40,10 @@ const Posts = ()=>{
 
     if(error)
         return <p style={{color: "red"}}>{error}</p>;
-    const filteredPosts = posts.filter(post =>post.title.toLowerCase().includes(search.toLowerCase()));
+        const filteredPosts = posts.filter(post =>
+post.title.toLowerCase().includes(search.toLowerCase()) ||
+String(post.userId).toLowerCase().includes(search.toLowerCase())
+);
 
     const renderPost = ()=>!loading
             ? filteredPosts.map(post=> <PostCard key={post.id} post={post}></PostCard>) 
@@ -49,7 +52,7 @@ const Posts = ()=>{
     return(
         <div className='container'>
           <h2>Добро пожаловать в Postovik</h2>
-          <input type="text" placeholder='Search posts...' className='search-input'
+          <input type="text" placeholder='Search posts or enter author name...' className='search-input'
           value={search} onChange={handlerInput} ref={inputRef}/>
           <section className='posts'>
             {filteredPosts.length === 0 && !loading &&(
