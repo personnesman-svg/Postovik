@@ -1,10 +1,11 @@
 .auth-wrapper {
   display: flex;
   justify-content: center;
-  align-items: center;
-  min-height: 50vh;
+  align-items: flex-start;
+  min-height: 100vh;
   width: 100%;
   padding: 1rem;
+  padding-top: 2rem;
   box-sizing: border-box;
 }
 
@@ -108,6 +109,9 @@
 }
 
 @media (max-width: 480px) {
+  .auth-wrapper {
+    padding-top: 1rem;   /* уменьшаем отступ на телефонах */
+  }
   .auth-wrapper .card {
     padding: 1rem;
   }
