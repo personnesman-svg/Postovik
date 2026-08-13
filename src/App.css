@@ -201,6 +201,6 @@ footer p {
   background: #1a1a1a;
 }
 .dark-theme .post-card a:hover {
-  color: white;
-  text-shadow: 0 0 4px whitesmoke;
+  color: var(--color-text);
+  text-shadow: 0 0 4px var(--color-text);
 }
