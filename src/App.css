@@ -1,0 +1,206 @@
+:root {
+  --font-main: "Inter", system-ui, sans-serif;
+  --color-bg: #fafafa;
+  --color-text: #222;
+  --color-primary: #0077ff;
+  --color-border: #e5e5e5;
+  --radius: 10px;
+  --transition: 0.25s ease;
+  --text-size: clamp(0.9rem, 1.2vw, 1.25rem);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  font-family: var(--font-main);
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  line-height: 1.6;
+  scroll-behavior: smooth;
+  font-size: var(--text-size);
+}
+
+.header {
+  background: #fff;
+  border-bottom: 1px solid var(--color-border);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: clamp(0.3rem, 1vw, 1rem) clamp(0.5rem, 2vw, 2rem); /* уменьшены минимальные отступы */
+}
+
+.logo {
+  margin: 0;
+  font-size: clamp(1rem, 2vw, 1.5rem); /* адаптивный размер, на телефонах меньше */
+  color: var(--color-primary);
+  font-weight: 600;
+}
+
+.nav {
+  display: flex;
+  gap: clamp(0.5rem, 1.5vw, 2.2rem); /* уменьшен минимальный зазор */
+}
+
+a {
+  text-decoration: none;
+  color: var(--color-text);
+  transition: var(--transition);
+}
+
+.nav a {
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.nav a:hover {
+  color: var(--color-primary);
+}
+
+.main {
+  min-height: 100vh;
+  padding: 2rem;
+  background: var(--color-bg);
+  display: flex;
+  justify-content: center;
+}
+
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: clamp(0.5rem, 2vw, 2rem); /* теперь адаптивно, а не фиксировано */
+}
+
+h2 {
+  color: var(--color-primary);
+}
+
+button {
+  background: var(--color-primary);
+  color: #fff;
+  border-radius: var(--radius);
+  border: none;
+  cursor: pointer;
+  padding: clamp(0.3rem, 0.2vw, 0.5rem) clamp(0.8rem, 1.5vw, 2rem);
+  margin-right: clamp(0.8rem, 1.5vw, 2rem);
+  font-size: 1rem;
+}
+
+.posts {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); /* уменьшено с 280px до 200px */
+  gap: 1.5rem;
+  margin: 1.5rem 0;
+}
+
+.post-card {
+  background: #fff;
+  border-radius: var(--radius);
+  border-bottom: 1px solid var(--color-border);
+  padding: clamp(1rem, 2vw, 1.5rem);
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.5);
+  transition: transform var(--transition), box-shadow var(--transition);
+}
+
+.post-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
+}
+
+.post-card h3 {
+  color: var(--color-primary);
+  margin-top: 0;
+}
+
+.post-card h3:hover {
+  color: var(--color-text);
+  font-size: 0.95rem;
+}
+
+.post-card p {
+  font-size: 0.95rem;
+}
+
+.post-card a {
+  color: var(--color-text);
+  font-weight: 500;
+}
+.post-card a:hover {
+  color: whitesmoke;
+  text-shadow: 0 0 4px black;
+}
+
+.search-input {
+  width: 100%;
+  max-width: 400px;
+  padding: 0.6rem 1rem;
+  margin-bottom: 2rem;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  font-size: 1rem;
+  font-family: var(--font-main);
+  transition: border var(--transition), box-shadow var(--transition);
+}
+
+.search-input:focus {
+  border-color: var(--color-primary);
+  box-shadow: 0 0 0 3px rgba(0, 119, 255, 0.15);
+  outline: none;
+}
+
+.footer {
+  min-height: 20vh;
+  padding: 1rem;
+  background: var(--color-bg);
+  display: flex;
+  justify-content: center;
+}
+
+footer p {
+  font-size: var(--text-size);
+  font-family: var(--font-main);
+  color: var(--color-text);
+}
+
+/* Тёмная тема */
+.dark-theme {
+  --color-bg: #1a1a1a;
+  --color-text: #e0e0e0;
+  --color-border: #333;
+  --color-primary: #4c9aff;
+}
+
+.dark-theme .post-card {
+  background: #2a2a2a;
+}
+
+.dark-theme .header {
+  background: #222;
+}
+
+.dark-theme .search-input {
+  background: #333;
+  color: #fff;
+  border-color: #555;
+}
+
+.dark-theme .search-input:focus {
+  border-color: var(--color-primary);
+}
+
+.dark-theme .footer {
+  background: #1a1a1a;
+}
+.dark-theme .post-card a:hover {
+  color: var(--color-text);
+  text-shadow: 0 0 4px var(--color-text);
+}

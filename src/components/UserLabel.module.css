@@ -1,0 +1,8 @@
+.author{
+    border: 1px solid whitesmoke;
+    border-radius: 5vw;
+    text-align: center;
+    transition: all 0.3s ease-in-out;
+    font-weight: bold;
+    background-color: whitesmoke;
+}
