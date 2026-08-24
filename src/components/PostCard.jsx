@@ -13,7 +13,7 @@ const PostCard = ({post})=>{
               <h3>{post.title}</h3>
               <a onClick={SwithVis}>Read more</a>
               <Modal open={vis}>
-                <p>{post.body}</p>
+                <p>{post.content}</p>
                 <button onClick={SwithVis}>Close</button>
               </Modal>
               <UserLabel post={post}></UserLabel>

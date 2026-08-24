@@ -20,7 +20,7 @@ const Posts = ()=>{
             try{
                 setLoading(true);
                 setError("");
-                const res= await fetch('https://jsonplaceholder.typicode.com/posts');
+                const res= await fetch('http://localhost:8000/backend-postovik/get_all_posts.php');
                 if (!res.ok)
                     throw new Error("Error");
                 const data = await res.json();
@@ -42,7 +42,7 @@ const Posts = ()=>{
         return <p style={{color: "red"}}>{error}</p>;
         const filteredPosts = posts.filter(post =>
 post.title.toLowerCase().includes(search.toLowerCase()) ||
-String(post.userId).toLowerCase().includes(search.toLowerCase())
+String(post.author_name).toLowerCase().includes(search.toLowerCase())
 );
 
     const renderPost = ()=>!loading
